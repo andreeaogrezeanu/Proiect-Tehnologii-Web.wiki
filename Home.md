@@ -11,8 +11,12 @@
 	Un utilizator:
 
 •	își poate crea unul sau mai multe jurnale de vacanță ce poate conține una sau mai multe povești, data în care acestea au fost create fiind salvată automat;
+
 •	poate adăuga imagini reprezentative pentru fiecare poveste dintr-un jurnal;
+
 •	poate șterge un jurnal sau o singură poveste dintr-un jurnal;  
+
 •	poate edita o poveste;
+
 •	poate distribui un jurnal sau un singur capitol dintr-un jurnal pe rețelele de socializare (Facebook, Twitter)
 
