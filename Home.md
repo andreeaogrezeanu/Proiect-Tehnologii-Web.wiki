@@ -5,7 +5,7 @@
 _**Jurnal multi-user integrat cu Google Translate**_
 
 
-**1.	User Story**
+1. User Story
 
 	,,Jurnal de Vacanță” este o platformă în care utilizatorii își pot crea unul sau mai multe jurnale de călătorie. 
 	Astfel, un utilizator își poate crea propria lui poveste de călătorie, salvând momentele frumoase pe care a avut ocazia să le petreacă în vacanță, cu scopul vizionării lor ulterioare. De asemenea, platforma oferă și celorlalți utilizatori oportunitatea de a vedea jurnalele de călătorie ale altor persoane, descoperind astfel locuri și culturi noi.
